@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.LinuxEmulator" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#4CAF50</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="android:statusBarColor">#121212</item>
+        <item name="android:navigationBarColor">#121212</item>
+    </style>
+</resources>

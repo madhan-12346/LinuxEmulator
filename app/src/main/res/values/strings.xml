@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Linux Emulator</string>
+    <string name="select_iso">Upload ISO</string>
+    <string name="boot_vm">Boot Linux</string>
+    <string name="stop_vm">Stop VM</string>
+    <string name="no_iso_selected">No ISO selected. Tap "Upload ISO" to pick a bootable Linux .iso image.</string>
+    <string name="command_hint">Enter Linux command...</string>
+    <string name="send">Send</string>
+</resources>
